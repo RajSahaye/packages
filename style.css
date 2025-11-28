@@ -1,0 +1,106 @@
+*{
+    margin: 0px;
+    padding:0px;
+}
+/* body{
+    background-color: green;
+} */
+.card{
+    width: 200px;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 100px;
+}
+.alert{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.clickBtn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+.o1,.o2,.o3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-tittle{
+    display: flex;
+    justify-content: center;
+}
+.o1{
+    margin-top: 10px;
+}
+#c1{
+    width: 250px;
+    height: 300px;
+    transform:scale(1,1);
+    transition:
+    transform 1s;
+}
+#c2{
+    width: 250px;
+    height: 300px;
+    transform: scale(1.2,1.2);
+    transition:
+    transform 1s;
+}
+#c3{
+    width: 250px;
+    height: 300px;
+    transition:
+    transform 1s;
+}
+#c1:hover{
+    border: 2px solid red;
+    transform: scale(1.1,1.1);
+    z-index: 1;
+}
+#c2:hover{
+    border: 2px solid yellow;
+    transform: scale(1.3,1.3);
+        z-index: 1;
+}
+#c3:hover{
+    border: 2px solid green;
+    transform: scale(1.1,1.1);
+        z-index: 1;
+}
+@media(max-width:992px){
+    #c1{
+        transform: scale(0.7,0.7);
+    }
+    #c2{
+        transform: scale(0.9,0.9);
+    }
+    #c3{
+        transform: scale(0.7,0.7);
+    }
+}
+@media(max-width:512px){
+    #c1{
+        transform: scale(0.7,0.7);
+    }
+    #c2{
+        transform: scale(0.8,0.8);
+    }
+    #c3{
+        transform: scale(0.7,0.7);
+    }
+    .o1{
+        font-size: 10px;
+    }
+    .o2{
+        font-size: 10px;
+    }
+    .o3{
+        font-size: 10px;
+    }
+}
